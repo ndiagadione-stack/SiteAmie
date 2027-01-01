@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+}
+h1{
+    text-align: center;
+    font-family:monotype corsiva; 
+   font-size:50px;
+}
+section{padding: 10px;}
+section img{width: 100%;}
+section .p1{
+    text-align: justify;
+    padding: 10px;
+    line-height: 25px;
+    font-size: large;
+}
+#roles{
+    width:920px;padding:10px;
+    text-align:justify;
+    margin-top: 200px;
+    margin-left:10px; 
+    line-height: 25px;
+    background-color: #eee;
+}
+section div{margin-left: 100px;}
+li{
+    padding: 5px;
+    margin-left:10px;
+}
+li a{
+    text-decoration: none;
+    color: #000;
+}
+li a:hover{
+    color: blue;
+    text-transform: uppercase;
+    text-decoration: 1px solid underline #265f26;
+}
+i{
+    font-size: x-large;
+    color: red;
+}
+footer{
+    display: block;  
+    font-size: large;
+    color: #fff;
+    bottom: 0;
+    padding: 2px;
+    margin-top: 400px;
+    background-color: #000;
+}
+footer .p2footer{
+    text-align: center;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Inscription etudiant</title>
+	<meta charset="UTF-8" />
+	<link rel="stylesheet" type="text/css" href="css/inscription.css">
+</head>
+
+<body>
+	<div class="block_forms">
+		<h1>Enregistrement étudiant </h1>
+		<form action="php/traitement.php" method="post">
+			<div class="blockRemplissage">
+				<label class="label" for="name" class="italique">Ine</label>
+				: &nbsp;<input class="input" type="text" id="ine" name="ine_name" required=""><br>
+			</div>
+			<div class="blockRemplissage">
+				<label class="label" for="name">Nom</label>
+				: &nbsp;<input class="input" type="text" id="nom" name="nom_name" required=""><br>
+			</div>
+			<div class="blockRemplissage">
+				<label class="label" for="prenom">Prénom</label>
+				: &nbsp;<input class="input" type="text" id="prenom" name="prenom_name" required=""><br>
+			</div>
+			<div class="blockRemplissage">
+				<label class="label" for="mail">Email</label>
+				: &nbsp;<input class="input" type="email" id="mail" name="mail_name" required=""><br>
+			</div>
+			<div class="blockRemplissage">
+				<label class="label" for="tel">Téléphone</label>
+				: &nbsp;<input class="input" type="text" id="tel" name="telephone_name" required=""><br>
+			</div>
+			<div class="blockRemplissage">
+				<label for="name"><i>Sexe</i>
+					:&nbsp;<select id="genre" name="sexe_name" required="">
+						<option value="">Selectionner votre  SEXE</option>
+						<option value="Masculin">Masculin</option>
+						<option value="Féminin">Féminin</option>
+					</select>
+				</label>
+			</div>
+			<div class="blockRemplissage">
+				<label for="filiere"><i>Filiere</i>
+					:&nbsp;<select id="filiere" name="filiere_name" required="">
+						<option value="">Selectionner votre FILIERE</option>
+						<option value="MIC">MIC</option>
+						<option value="MAI">MAI</option>
+						<option value="IDA">IDA</option>
+						<option value="AES">AES</option>
+						<option value="JP">JP</option>
+					</select>
+				</label>
+			</div>
+			<div class="blockRemplissage">
+				<label for="eno"><i>Eno</i>
+					:&nbsp;<select id="eno" name="eno_name" required="">
+						<option value=""> Selectionner votre ENO </option>
+						<option value="Dakar">Dakar</option>
+						<option value="Thies">Thies</option>
+						<option value="Diourbel">Diourbel</option>
+						<option value="Louga">Louga</option>
+						<option value="Podor">Podor</option>
+						<option value="Ziguinchor">Ziguinchor</option>
+						<option value="Guieidawaye">Fatick ieidawaye</option>
+					</select>
+				</label>
+			</div>
+			<div class="block_inscrire">
+				<input type="submit" value="Inscrire" name="s'inscrire">
+			</div>
+		</form>
+</body>
+
+</html>

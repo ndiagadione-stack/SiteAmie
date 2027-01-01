@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+}
+h1{
+    text-align: center;
+    font-size: xx-large;
+    color: #267f26;
+    word-spacing: 15px;
+}
+body .block_forms{
+    font-size: large;
+    font-weight: 15px;
+    width: 800px;
+    margin-top: 100px;
+    margin-left: 240px;
+    padding: 10px;
+    background-color: #eee;
+    box-shadow: 0 20px 20px 20px #ccc;
+}
+.Deconn_container{display: inline-block;}
+.block_forms .Deconn_p{font-size: xx-large;}
+i .dirigConnexion{float: right;font-size: x-large;}
+form .container{
+    margin-top: 70px;
+}
+.block_forms .blockRemplissage{
+    margin-bottom: 30px;
+    margin-left: 140px;
+}
+.block_forms .label{
+    display: block;
+    float: left;
+    text-transform: uppercase;;
+    margin-top: 8px;
+    width: 170px;
+}
+.block_forms .input{
+    width: 300px;
+    height: 35px;
+    padding-left: 10px;
+    border: none;
+    outline: none;
+    box-shadow: 0 10px 10px #ccc;
+}
+.block_inscrire{
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+}
+.block_inscrire input{
+    width: 310px;
+    margin-left: 170px;
+    padding: 10px;
+    color: maroon;
+    font-size: large;
+    text-transform: uppercase;
+    border: none;
+    outline: none;
+    background-color: #267f26;
+    cursor: pointer;
+    box-shadow: 0 10px 10px #ccc;
+    transition: 1.5s;
+    -webkit-transition: 1.5s;
+    -moz-transition: 1.5s;
+    -ms-transition: 1.5s;
+    -o-transition: 1.5s;
+}
+.block_inscrire input:hover{
+     background-color: antiquewhite;
+     transition: 1s;
+     -webkit-transition: 1s;
+     -moz-transition: 1s;
+     -ms-transition: 1s;
+     -o-transition: 1s;
+}

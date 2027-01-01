@@ -1,0 +1,213 @@
+body{
+    margin:0;
+    padding: 0;
+    background-color: #eee;
+}
+header{
+    display: block;
+    margin: 0;
+    padding: 5px;    
+}
+header p{margin-top: 100px;}
+header h1{
+    margin-top: 20px;
+    font-size: xx-large;
+    color: maroon;
+}
+header img{width: 100%;border: none;}
+.ol img{margin-top:20px;}
+.ol{
+    display: block;
+    width:100%;
+    position: fixed;
+    top: -20px;
+    left: 0;z-index: 1;
+    background-color: #fff;
+}
+.ol li{
+    display: block;
+    float: left;
+    padding: 5px;
+    margin-top: 2px;
+    margin-bottom: 15px;
+    list-style: none;
+    font-size: larger;
+}
+.ol li a{
+    padding: 10px;
+    color: #000;
+    text-decoration: none;
+}
+.ol li a:hover{color:maroon;text-decoration: 1px solid underline;}
+.block_inscription{
+    display: block;
+    float: right;
+    font-size: large;
+    margin-top: -15px;
+    margin-right: 100px;
+}
+.block_inscription a{
+    text-decoration: none;
+    color: #000;
+    font-size: large;
+}
+.block_inscription a:hover{color:maroon;text-decoration: 1px solid underline;}
+.block_inscription .connexion{
+    padding: 5px;
+    background-color: #267f26;
+    border-top-right-radius: 20px;
+    border: none;
+}
+.block_inscription .deconnexion{
+    padding: 5px;
+    background-color: lightgreen;
+    border-top-left-radius: 20px;
+    border: none;
+}
+.blockHidden{
+    display: inline-block;
+    width: 100%;
+    height:   50px;
+    margin-top: 20px;
+    background-color: rgb(73, 5, 5);
+}
+section h2{font-size: xx-large;color: maroon;text-align: center;}
+section .article1{
+    margin-top: 40px;
+    margin-left: 20px;
+    margin-right:20px;
+    padding: 10px;
+    text-align: center;
+    font-size: large;
+    line-height: 30px;
+    font-family: monospace;
+    border: 1px ridge #ccc;
+    background-color: #fff;
+}
+.metiers{
+    display: inline-block;
+    width: 95%;
+    margin-top: 100px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding:10px;
+    background-color:green;
+}
+.metiers a{text-decoration: none;color: inherit;}
+.metiers a:hover{color: blue;text-decoration: 2px solid underline;}
+.nav2{
+    z-index: 0;
+    padding-left: 200px;
+    background-color:#fff;}
+.nav2 .ul2{   
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    line-height: 20px;
+}
+.nav2 .ul2 .ul2li{
+    display: block;
+    float: left;
+    position: relative;
+    top:auto;
+    list-style: none;
+    font-size: larger;
+    margin-left: 100px;
+    padding: 20px;
+    margin-bottom: 10px;
+    background-color: #267f26;
+    color: maroon;
+}
+.nav2 .ul2 .ul2li ol{
+    line-height: 50px;
+    margin-top: -5px;
+    padding: 10px;
+}
+.nav2 .ul2 li ol li a{text-decoration: none;color: #000;}
+.nav2 .ul2 li ol li a:hover{text-decoration: underline;color: blue;}
+.blocksPoles h1{color: maroon;}
+.blocksPoles .nav3{line-height: 50px;}
+section .article2{
+    margin-top: 100px;
+    margin-left: 20px;
+    margin-right:20px;
+    padding: 10px;
+    text-align: center;
+    font-size: large;
+    line-height: 30px;
+    font-family: monospace;
+    border: 1px ridge #ccc;
+    background-color: #fff;
+}
+h3{
+    margin-top: 250px;
+    text-align: center;
+    font-size: x-large;
+}
+form{
+    margin: 10px;
+    padding: 40px;
+    background-color: #fff;
+}
+form fieldset{margin-bottom:20px;}
+form legend{color: #267f26;font-size: large;}
+form label{display: block;float: left;
+    width: 150px;margin-top: 15px;}
+fieldset input{
+    width: 575px;
+    height: 35px;
+    padding-left: 10px;
+    border-color: blue;
+    margin-bottom: 15px;
+} 
+form textarea{border: 2px solid blue;}
+form input[type="submit"]{
+    padding: 15px;
+    border: none;
+    font-size: medium;
+    color: #fff;
+    cursor: pointer;
+    outline: none;
+    background-color: #000;
+}
+form input[type="submit"]:hover{
+    background-color: maroon;
+    color: #267f26;
+    transition: 0.8s;
+    -webkit-transition: 0.8s;
+    -moz-transition: 0.8s;
+    -ms-transition: 0.8s;
+    -o-transition: 0.8s;
+}
+.block_contacts{
+    display: inline-block;
+    width: 95%;
+    margin-top: 250px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding:10px;
+    color: #267f26;
+    background-color:  maroon;
+}
+.block_contacts h2{font-size: 50px;font-family: monospace;}
+.block_contacts p{
+    display: block;
+    float: left;
+    margin: 10px;
+    padding: 10px;
+    line-height: 45px;
+
+}
+.block_contacts p b{color: #000;font-size: large;}
+.block_contacts p a{text-decoration: none;color: inherit;}
+footer{
+    display: block;  
+    font-size: large;
+    color: #fff;
+    bottom: 0;
+    padding: 2px;
+    margin-top: 200px;
+    background-color: #000;
+}
+footer div{margin:10px;}
+footer .p2footer{text-align: center;}
